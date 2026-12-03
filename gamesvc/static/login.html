@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로그인 · 크로노 아레나 신고센터</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <main class="login-wrap">
+    <form class="login-card" id="login-form" autocomplete="off">
+      <div class="brand">크로노 아레나 신고센터<small>신고 접수와 운영자 검토</small></div>
+      <div class="field">
+        <label for="user-id">ID</label>
+        <input class="input" id="user-id" name="user_id" maxlength="32" placeholder="예: 1" required autofocus>
+      </div>
+      <div class="form-error" id="error" role="alert" hidden></div>
+      <button class="btn primary" id="submit" type="submit">로그인</button>
+      <div>
+        <p class="hint">ID만 입력하면 그 계정의 상태로 시작합니다. 데모 계정:</p>
+        <table class="accounts">
+          <tr><td><button type="button" data-id="1">1</button></td><td>새벽별빛</td><td class="hint">신고자</td></tr>
+          <tr><td><button type="button" data-id="2">2</button></td><td>고구마전사</td><td class="hint">신고자</td></tr>
+          <tr><td><button type="button" data-id="3">3</button></td><td>민트초코칩</td><td class="hint">신고자</td></tr>
+          <tr><td><button type="button" data-id="admin">admin</button></td><td>운영자</td><td class="hint">검토 대기열</td></tr>
+        </table>
+      </div>
+    </form>
+  </main>
+  <script>
+    const form = document.getElementById('login-form');
+    const input = document.getElementById('user-id');
+    const errorBox = document.getElementById('error');
+    const submit = document.getElementById('submit');
+    document.querySelectorAll('.accounts button').forEach((b) => b.addEventListener('click', () => { input.value = b.dataset.id; input.focus(); }));
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const userId = input.value.trim();
+      if (!userId) return;
+      errorBox.hidden = true;
+      submit.disabled = true;
+      try {
+        const res = await fetch('/api/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ user_id: userId }) });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.detail || '로그인하지 못했습니다.');
+        location.href = data.next;
+      } catch (err) {
+        errorBox.textContent = err.message;
+        errorBox.hidden = false;
+        submit.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

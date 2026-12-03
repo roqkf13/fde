@@ -1,0 +1,17 @@
+# 비밀 — 실제 키는 .env 에만 둔다(예시는 .env.example)
+.env
+.env.*
+!.env.example
+
+# 파이썬 환경·캐시
+.venv/
+__pycache__/
+*.pyc
+
+# 외부 공개 데이터셋 원본 — 라이선스가 섞여 있고(NC-ND·라이선스 없음 등) 크다(157MB).
+# 폴더마다 있는 SOURCE.md(출처·라이선스·받은 날)만 올리고, 데이터는 그 문서를 보고 다시 받는다.
+data/external/*/*
+!data/external/*/SOURCE.md
+
+# Claude Code 개인 설정
+.claude/settings.local.json

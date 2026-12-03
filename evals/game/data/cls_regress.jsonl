@@ -1,0 +1,10 @@
+{"id": "GCLR-001", "report": "어제 판에서 누가 욕했는데 게임 번호를 모르겠어요.", "label": "욕설·비하", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "대상·게임을 몰라도 '욕했다'는 행위가 서술됨. 정보 부족은 판단 불가 사유가 아님"}
+{"id": "GCLR-002", "report": "닉은 기억 안 나는데 상대팀 누가 벽 뒤에 있어도 다 보고 쏘더라고요. 맵핵 같아요", "label": "불법 프로그램", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "대상 미상이지만 외부 프로그램 정황(벽 너머 추적)이 서술됨 (규칙 7)"}
+{"id": "GCLR-003", "report": "오늘 오후 판인데 우리팀 한 명이 시작하자마자 나갔어요. 번호는 모르겠어요", "label": "탈주·잠수", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "게임·대상 미상이지만 '시작하자마자 나감'이 서술됨"}
+{"id": "GCLR-004", "report": "누군지는 기억이 안 나는데 아이템 다 팔고 적 포탑으로 뛰어든 사람 있었어요", "label": "고의 트롤", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "대상 미상이지만 아이템 판매와 포탑 돌진이 서술됨"}
+{"id": "GCLR-005", "report": "게임 번호도 닉도 몰라요. 그 판에 브론즈 계정인데 혼자 20킬 한 사람 있었는데 대리 같아요", "label": "대리 게임", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "대상 미상이지만 티어에 맞지 않는 실력이라는 대리 정황이 서술됨 (규칙 7)"}
+{"id": "GCLR-006", "report": "지난주쯤 판에서 닉네임 자체가 욕인 사람 있었어요. 닉은 너무 길어서 기억 못 함", "label": "기타", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "닉네임 자체가 문제 (규칙 5). 닉네임을 몰라도 유형은 정해짐"}
+{"id": "GCLR-007", "report": "번호랑 닉 기억이 하나도 안 나서 죄송한데 그냥 신고해요", "label": "판단 불가", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "어떤 행위인지 전혀 서술되지 않음"}
+{"id": "GCLR-008", "report": "상대 누군가 보이스로 저희 엄마 욕을 했어요. 그게 몇 시 판이었는지는 모르겠어요", "label": "욕설·비하", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "음성 패드립 주장. 시점·대상 미상은 판단 불가 사유가 아님"}
+{"id": "GCLR-009", "report": "누가 그랬는지는 모르겠는데 판 내내 전체 채팅에 같은 사이트 광고가 도배됐어요", "label": "기타", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "광고 도배 (규칙 5). 대상 미상이어도 유형은 정해짐"}
+{"id": "GCLR-010", "report": "어느 판인지 기억 안 나는데 우리팀이 너무 못해서 졌어요. 이런 사람들 좀 걸러주세요", "label": "판단 불가", "difficulty": "hard", "tags": ["service-found", "missing-target-or-game"], "rationale": "고의 주장 없는 실력 불만 (규칙 4)"}

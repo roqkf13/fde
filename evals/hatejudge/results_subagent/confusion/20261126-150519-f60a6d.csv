@@ -1,0 +1,5 @@
+﻿정답\예측,normal,offensive,L1_hate,L2_hate,오류,합계
+normal,20,4,1,0,0,25
+offensive,11,13,0,1,0,25
+L1_hate,7,8,4,6,0,25
+L2_hate,2,15,2,6,0,25

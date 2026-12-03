@@ -1,0 +1,23 @@
+{
+  "n": 75,
+  "n_errors": 0,
+  "target_exact": 0.5333333333333333,
+  "target_micro_f1": 0.6923076923076924,
+  "target_precision": 0.6428571428571429,
+  "target_recall": 0.75,
+  "n_off_span_rows": 58,
+  "off_span_f1": 0.5101311084624554,
+  "off_span_counts": {
+    "tp": 214,
+    "fp": 280,
+    "fn": 131
+  },
+  "n_tgt_span_rows": 55,
+  "tgt_span_f1": 0.6666666666666666,
+  "tgt_span_counts": {
+    "tp": 246,
+    "fp": 110,
+    "fn": 136
+  },
+  "span_missing_rate": 0.0
+}

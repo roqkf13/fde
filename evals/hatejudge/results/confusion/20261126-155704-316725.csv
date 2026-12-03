@@ -1,0 +1,10 @@
+﻿대상 유형,TP,FP,FN,support
+individual,5,6,3,8
+political,9,6,0,9
+region_race,9,0,2,11
+gender,4,2,0,4
+age,3,0,0,3
+disabled,3,1,2,5
+religion,3,0,0,3
+job,1,0,0,1
+others,0,5,1,1

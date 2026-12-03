@@ -1,0 +1,51 @@
+{
+  "n": 14,
+  "n_errors": 0,
+  "item_exact_acc": 0.5714285714285714,
+  "acc_excl_low": 0.5384615384615384,
+  "specificity_acc": 0.8571428571428571,
+  "specificity_mae": 0.14285714285714285,
+  "severity_acc": 1.0,
+  "severity_mae": 0.0,
+  "corroboration_acc": 0.7142857142857143,
+  "corroboration_macro_f1": 0.6877705627705628,
+  "per_verdict": {
+    "확인됨": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 4
+    },
+    "일부 확인": {
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "support": 4
+    },
+    "확인 불가": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "support": 3
+    },
+    "기록과 다름": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "support": 3
+    }
+  },
+  "evidence_total_mae": 0.35714285714285715,
+  "evidence_level_acc": 0.9285714285714286,
+  "priority_score_mae": 0.21428571428571427,
+  "priority_level_acc": 1.0,
+  "priority_spearman": 0.9360490428618402,
+  "top_queue_recall": 1.0,
+  "top_queue_precision": 1.0,
+  "needs_supplement_acc": 1.0,
+  "acc_by_difficulty": {
+    "easy": 0.75,
+    "medium": 0.2,
+    "hard": 0.8
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "user": {
+    "id": "1",
+    "name": "김지원",
+    "department": "마케팅팀",
+    "title": "대리"
+  },
+  "suggested_questions": [
+    "NB-0392 노트북이 부팅 중에 파란 화면이 뜨면서 계속 재시작돼요. 어제 윈도우 업데이트를 했어요.",
+    "3층 복합기에서 인쇄하면 글자가 다 깨져 나와요.",
+    "PC-2210 컴퓨터가 너무 느려졌어요. 윈도우 10이고 켜는 데만 10분 걸려요.",
+    "NB-1042 노트북에서 와이파이가 자꾸 끊겨요.",
+    "공유 드라이브 마케팅 폴더에 쓰기 권한을 받고 싶어요."
+  ],
+  "assets": [
+    {
+      "asset_id": "NB-0392",
+      "type": "노트북",
+      "model": "Lenovo ThinkPad T14",
+      "os": "Windows 11 23H2",
+      "department": "마케팅팀",
+      "status": "점검 필요",
+      "status_note": "동일 모델에서 부팅 오류 신고가 이어져 사전 점검 대상으로 분류됨",
+      "warranty_until": "2027-03-31",
+      "last_checked": "2026-09-18"
+    },
+    {
+      "asset_id": "PC-2210",
+      "type": "데스크톱",
+      "model": "HP EliteDesk 800 G6",
+      "os": "Windows 10 22H2",
+      "department": "마케팅팀",
+      "status": "교체 예정",
+      "status_note": "노후 장비로 2026년 12월 교체 예정",
+      "warranty_until": "2025-06-30",
+      "last_checked": "2026-06-12"
+    },
+    {
+      "asset_id": "MON-0771",
+      "type": "모니터",
+      "model": "Dell U2723QE (27인치 4K)",
+      "os": "해당 없음",
+      "department": "마케팅팀",
+      "status": "정상",
+      "status_note": "특이사항 없음",
+      "warranty_until": "2028-01-31",
+      "last_checked": "2026-10-12"
+    },
+    {
+      "asset_id": "TAB-0114",
+      "type": "태블릿",
+      "model": "iPad Air (M2)",
+      "os": "iPadOS 17.7",
+      "department": "마케팅팀",
+      "status": "수리 접수",
+      "status_note": "충전 불량으로 수리 접수(11/18). 서비스센터 입고 예정 11/24",
+      "warranty_until": "2027-05-31",
+      "last_checked": "2026-11-18"
+    },
+    {
+      "asset_id": "PRN-0301",
+      "type": "복합기",
+      "model": "Ricoh MP C3004 (3층 공용)",
+      "os": "해당 없음",
+      "department": "공용 (3층)",
+      "status": "정상",
+      "status_note": "특이사항 없음",
+      "warranty_until": "2027-06-30",
+      "last_checked": "2026-10-28"
+    }
+  ],
+  "incidents": [
+    {
+      "incident_id": "INC-2026-1112",
+      "title": "Windows 11 11월 품질 업데이트 후 ThinkPad T14에서 부팅 중 파란 화면(CRITICAL_PROCESS_DIED) 반복 재시작",
+      "status": "진행 중",
+      "severity": "높음",
+      "started_at": "2026-11-12",
+      "workaround": "복구 환경(WinRE)에서 최근 품질 업데이트를 제거한 뒤 재부팅합니다. 직접 진행이 어려우면 헬프데스크에 방문하세요.",
+      "resolution_eta": "2026-11-25 패치 배포 예정",
+      "affected_assets": ["NB-0392", "NB-0394", "NB-0401", "NB-0417"]
+    },
+    {
+      "incident_id": "INC-2026-1119",
+      "title": "3층 복합기 드라이버 업데이트 후 출력 글자 깨짐",
+      "status": "진행 중",
+      "severity": "중간",
+      "started_at": "2026-11-19",
+      "workaround": "프린터 드라이버를 PCL6로 변경한 뒤 인쇄합니다.",
+      "resolution_eta": "2026-11-22 드라이버 재배포 예정",
+      "affected_assets": ["PRN-0301"]
+    },
+    {
+      "incident_id": "INC-2026-1027",
+      "title": "Dell U2723QE를 USB-C 도킹으로 연결하면 화면이 깜빡임",
+      "status": "해결됨",
+      "severity": "낮음",
+      "started_at": "2026-10-27",
+      "workaround": "모니터 펌웨어를 최신 버전으로 업데이트하고 도킹을 다시 연결합니다.",
+      "resolution_eta": "2026-11-05 해결 완료",
+      "affected_assets": ["MON-0771", "MON-0772"]
+    },
+    {
+      "incident_id": "INC-2026-1117",
+      "title": "iPadOS 17.7 업데이트 후 일부 iPad Air에서 충전이 중간에 끊김",
+      "status": "모니터링",
+      "severity": "중간",
+      "started_at": "2026-11-17",
+      "workaround": "정품 USB-C 케이블과 20W 어댑터를 사용합니다.",
+      "resolution_eta": "제조사 패치 확인 중 (일정 미정)",
+      "affected_assets": ["TAB-0114", "TAB-0120"]
+    }
+  ]
+}

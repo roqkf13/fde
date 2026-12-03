@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>신고 검토 · 크로노 아레나</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand with-nav">크로노 아레나 운영</div>
+      <nav class="nav" aria-label="운영자 화면">
+        <a href="/review" aria-current="page">신고 검토</a>
+        <a href="/evals">평가셋</a>
+      </nav>
+      <div class="user-chip" id="user-chip"></div>
+      <button class="btn" id="btn-logout" type="button">로그아웃</button>
+    </header>
+    <main class="review-wrap">
+      <section class="panel queue" aria-labelledby="h-queue">
+        <h2 id="h-queue">검토 대기열</h2>
+        <div class="filters" id="filters" role="group" aria-label="상태 필터"></div>
+        <p class="note">우선순위 점수, 증거 완성도, 접수 시각 순으로 정렬합니다.</p>
+        <ul class="qlist" id="qlist"></ul>
+      </section>
+      <section class="detail" id="detail" aria-live="polite">
+        <div class="panel"><div class="empty-box">왼쪽 대기열에서 신고를 선택하세요.</div></div>
+      </section>
+    </main>
+  </div>
+  <script src="/static/common.js"></script>
+  <script src="/static/review.js"></script>
+</body>
+</html>

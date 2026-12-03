@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT 요청 데스크</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">IT 요청 데스크</div>
+      <div class="user-chip" id="user-chip"></div>
+      <button class="btn" id="btn-reset" type="button">새 문의</button>
+      <button class="btn" id="btn-logout" type="button">로그아웃</button>
+    </header>
+
+    <div class="wrap">
+      <section class="chat" aria-label="대화">
+        <div id="thread" aria-live="polite"></div>
+        <form class="composer" id="composer">
+          <textarea id="input" rows="1" placeholder="IT 문의를 입력하세요. Enter로 전송, Shift+Enter로 줄바꿈" aria-label="문의 입력"></textarea>
+          <button class="btn primary" id="send" type="submit">전송</button>
+        </form>
+      </section>
+
+      <aside class="side" aria-label="상태">
+        <section class="panel">
+          <h3>내 자산</h3>
+          <ul class="assets" id="assets"></ul>
+          <p class="note">로그인한 사용자의 DB입니다. 항목을 누르면 입력창에 자산번호가 들어갑니다.</p>
+        </section>
+        <section class="panel" id="memory-panel">
+          <h3>단기 메모리</h3>
+          <div id="memory"></div>
+        </section>
+        <section class="panel" id="cache-panel">
+          <h3>프롬프트 캐시</h3>
+          <div id="cache"></div>
+        </section>
+      </aside>
+    </div>
+  </div>
+  <script src="/static/chat.js"></script>
+</body>
+</html>

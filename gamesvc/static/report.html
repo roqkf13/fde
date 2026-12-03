@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>신고하기 · 크로노 아레나</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">크로노 아레나 신고센터</div>
+      <div class="user-chip" id="user-chip"></div>
+      <button class="btn" id="btn-logout" type="button">로그아웃</button>
+    </header>
+    <main class="report-wrap">
+      <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+        <section class="panel compose" aria-labelledby="h-compose">
+          <h2 id="h-compose">신고 접수</h2>
+          <textarea class="input" id="text" maxlength="2000" placeholder="어느 게임에서 누가 무엇을 했는지 적어 주세요. 게임 번호, 닉네임, 시점이 있으면 더 빨리 검토됩니다."></textarea>
+          <div class="row">
+            <span class="hint" id="count">0 / 2000</span>
+            <button class="btn primary" id="send" type="button">신고 접수</button>
+          </div>
+          <div class="form-error" id="send-error" role="alert" hidden></div>
+        </section>
+        <section class="panel" aria-labelledby="h-matches">
+          <h2 id="h-matches">내 최근 게임</h2>
+          <ul class="matches" id="matches"></ul>
+          <p class="note">누르면 신고문에 게임 번호가 들어갑니다. 내가 참가한 게임만 조회됩니다.</p>
+        </section>
+        <section class="panel" aria-labelledby="h-samples">
+          <h2 id="h-samples">신고 예시</h2>
+          <div class="samples" id="samples"></div>
+        </section>
+      </div>
+      <section class="panel" aria-labelledby="h-mine">
+        <h2 id="h-mine">내 신고</h2>
+        <div class="myreports" id="mine"><div class="empty-box">아직 접수한 신고가 없습니다.</div></div>
+        <p class="note">접수한 신고는 자동으로 분류·조회된 뒤 운영자 검토 대기열에 들어갑니다. 정보가 부족하면 보완 요청이 표시됩니다.</p>
+      </section>
+    </main>
+  </div>
+  <script src="/static/common.js"></script>
+  <script src="/static/report.js"></script>
+</body>
+</html>

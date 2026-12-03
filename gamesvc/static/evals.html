@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>평가셋 · 크로노 아레나</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand with-nav">크로노 아레나 운영</div>
+      <nav class="nav" aria-label="운영자 화면">
+        <a href="/review">신고 검토</a>
+        <a href="/evals" aria-current="page">평가셋</a>
+      </nav>
+      <div class="user-chip" id="user-chip"></div>
+      <button class="btn" id="btn-logout" type="button">로그아웃</button>
+    </header>
+    <main class="review-wrap evals-wrap">
+      <section class="panel queue" aria-labelledby="h-sets">
+        <h2 id="h-sets">평가셋</h2>
+        <p class="note" id="sets-note">불러오는 중…</p>
+        <ul class="setgroups" id="setlist"></ul>
+      </section>
+      <section class="detail" id="detail" aria-live="polite">
+        <div class="panel"><div class="empty-box">왼쪽에서 평가셋을 선택하세요.</div></div>
+      </section>
+    </main>
+  </div>
+  <script src="/static/common.js"></script>
+  <script src="/static/evals.js"></script>
+</body>
+</html>

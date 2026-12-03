@@ -1,0 +1,33 @@
+{
+  "n": 24,
+  "n_errors": 0,
+  "game_id_acc": 0.9583333333333334,
+  "game_id_precision": 1.0,
+  "game_id_recall": 0.9473684210526315,
+  "game_id_f1": 0.972972972972973,
+  "game_id_counts": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 1
+  },
+  "game_id_hallucination_rate": 0.0,
+  "target_set_exact_acc": 1.0,
+  "target_precision": 1.0,
+  "target_recall": 1.0,
+  "target_f1": 1.0,
+  "target_counts": {
+    "tp": 20,
+    "fp": 0,
+    "fn": 0
+  },
+  "target_hallucination_rate": 0.0,
+  "desc_only_recall": 1.0,
+  "content_presence_acc": 1.0,
+  "content_kw_recall": 0.9761904761904762,
+  "item_exact_acc": 0.9583333333333334,
+  "acc_by_difficulty": {
+    "easy": 0.8333333333333334,
+    "medium": 1.0,
+    "hard": 1.0
+  }
+}

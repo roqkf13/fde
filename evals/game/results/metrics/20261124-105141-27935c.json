@@ -1,0 +1,56 @@
+{
+  "n": 10,
+  "n_errors": 0,
+  "accuracy": 0.9,
+  "macro_f1": 0.9238095238095239,
+  "weighted_f1": 0.8933333333333333,
+  "per_label": {
+    "욕설·비하": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 2
+    },
+    "고의 트롤": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "탈주·잠수": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "불법 프로그램": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "대리 게임": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "기타": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    },
+    "판단 불가": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 2
+    }
+  },
+  "acc_by_difficulty": {
+    "easy": null,
+    "medium": null,
+    "hard": 0.9
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "n": 15,
+  "n_errors": 0,
+  "game_id_acc": 1.0,
+  "game_source_acc": 1.0,
+  "target_set_exact_acc": 1.0,
+  "target_source_acc": 1.0,
+  "item_exact_acc": 1.0,
+  "avg_tool_calls": 1.9333333333333333,
+  "avg_rounds": 2.6666666666666665,
+  "acc_by_difficulty": {
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 1.0
+  }
+}

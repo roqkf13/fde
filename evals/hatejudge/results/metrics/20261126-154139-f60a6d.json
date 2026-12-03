@@ -1,0 +1,34 @@
+{
+  "n": 100,
+  "n_errors": 0,
+  "accuracy": 0.43,
+  "macro_f1": 0.4003315043999006,
+  "weighted_f1": 0.4003315043999007,
+  "binary_acc": 0.83,
+  "per_label": {
+    "normal": {
+      "precision": 0.6428571428571429,
+      "recall": 0.72,
+      "f1": 0.6792452830188679,
+      "support": 25
+    },
+    "offensive": {
+      "precision": 0.3018867924528302,
+      "recall": 0.64,
+      "f1": 0.4102564102564102,
+      "support": 25
+    },
+    "L1_hate": {
+      "precision": 0.42857142857142855,
+      "recall": 0.12,
+      "f1": 0.1875,
+      "support": 25
+    },
+    "L2_hate": {
+      "precision": 0.5,
+      "recall": 0.24,
+      "f1": 0.32432432432432434,
+      "support": 25
+    }
+  }
+}

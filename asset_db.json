@@ -1,0 +1,164 @@
+{
+  "assets": [
+    {
+      "asset_id": "NB-0392",
+      "type": "노트북",
+      "model": "Lenovo ThinkPad T14",
+      "os": "Windows 11 23H2",
+      "department": "마케팅팀",
+      "status": "점검 필요",
+      "status_note": "동일 모델에서 부팅 오류 신고가 이어져 사전 점검 대상으로 분류됨",
+      "warranty_until": "2027-03-31",
+      "last_checked": "2026-09-18"
+    },
+    {
+      "asset_id": "NB-1042",
+      "type": "노트북",
+      "model": "Dell Latitude 5440",
+      "os": "Windows 11 23H2",
+      "department": "영업팀",
+      "status": "정상",
+      "status_note": "특이사항 없음",
+      "warranty_until": "2028-05-31",
+      "last_checked": "2026-08-27"
+    },
+    {
+      "asset_id": "MB-1147",
+      "type": "노트북",
+      "model": "MacBook Pro 14 (M3)",
+      "os": "macOS 14.6 Sonoma",
+      "department": "디자인팀",
+      "status": "정상",
+      "status_note": "특이사항 없음",
+      "warranty_until": "2027-10-31",
+      "last_checked": "2026-10-05"
+    },
+    {
+      "asset_id": "SRV-0058",
+      "type": "서버",
+      "model": "개발용 가상 서버 (4vCPU, 16GB)",
+      "os": "Ubuntu 22.04 LTS",
+      "department": "개발팀",
+      "status": "정상",
+      "status_note": "정기 보안 패치 적용 완료",
+      "warranty_until": null,
+      "last_checked": "2026-11-10"
+    },
+    {
+      "asset_id": "PC-2210",
+      "type": "데스크톱",
+      "model": "HP EliteDesk 800 G6",
+      "os": "Windows 10 22H2",
+      "department": "경영지원팀",
+      "status": "교체 예정",
+      "status_note": "노후 장비로 2026년 12월 교체 예정",
+      "warranty_until": "2025-06-30",
+      "last_checked": "2026-06-12"
+    },
+    {
+      "asset_id": "NB-0821",
+      "type": "노트북",
+      "model": "Samsung Galaxy Book3 Pro",
+      "os": "Windows 11 23H2",
+      "department": "인사팀",
+      "status": "수리 접수",
+      "status_note": "화면 깜빡임으로 수리 접수(11/19). 서비스센터 입고 예정 11/24",
+      "warranty_until": "2027-01-31",
+      "last_checked": "2026-11-19"
+    },
+    {
+      "asset_id": "PRN-0301",
+      "type": "복합기",
+      "model": "Ricoh MP C3004",
+      "os": "해당 없음",
+      "department": "공용 (3층)",
+      "status": "정상",
+      "status_note": "특이사항 없음",
+      "warranty_until": "2027-06-30",
+      "last_checked": "2026-10-28"
+    },
+    {
+      "asset_id": "NB-0555",
+      "type": "노트북",
+      "model": "LG gram 16",
+      "os": "Windows 11 23H2",
+      "department": "개발팀",
+      "status": "정상",
+      "status_note": "특이사항 없음",
+      "warranty_until": "2028-02-29",
+      "last_checked": "2026-09-30"
+    }
+  ],
+  "incidents": [
+    {
+      "incident_id": "INC-2026-1112",
+      "title": "Windows 11 11월 품질 업데이트 후 ThinkPad T14에서 부팅 중 파란 화면(CRITICAL_PROCESS_DIED) 반복 재시작",
+      "status": "진행 중",
+      "severity": "높음",
+      "started_at": "2026-11-12",
+      "workaround": "복구 환경(WinRE)에서 최근 품질 업데이트를 제거한 뒤 재부팅합니다. 직접 진행이 어려우면 헬프데스크에 방문하세요.",
+      "resolution_eta": "2026-11-25 패치 배포 예정",
+      "affected_assets": ["NB-0392", "NB-0394", "NB-0401", "NB-0417"]
+    },
+    {
+      "incident_id": "INC-2026-1115",
+      "title": "영업팀 층 사내 와이파이 AP 펌웨어 업데이트 후 3~5분마다 연결 끊김",
+      "status": "진행 중",
+      "severity": "중간",
+      "started_at": "2026-11-15",
+      "workaround": "유선 랜 또는 모바일 핫스팟을 임시로 사용합니다.",
+      "resolution_eta": "2026-11-24 펌웨어 롤백 예정",
+      "affected_assets": ["NB-1042", "NB-1043", "NB-1051", "NB-1066", "NB-1078"]
+    },
+    {
+      "incident_id": "INC-2026-1108",
+      "title": "macOS 14에서 슬랙 데스크톱 앱 알림 미수신 (집중 모드 연동 오류)",
+      "status": "해결됨",
+      "severity": "낮음",
+      "started_at": "2026-11-08",
+      "workaround": "슬랙 앱을 최신 버전으로 업데이트한 뒤 앱을 재시작합니다.",
+      "resolution_eta": "2026-11-14 해결 완료",
+      "affected_assets": ["MB-1147", "MB-1150"]
+    },
+    {
+      "incident_id": "INC-2026-1101",
+      "title": "개발 서버 구간 방화벽 유휴 세션 타임아웃 단축으로 SSH 세션 끊김",
+      "status": "모니터링",
+      "severity": "중간",
+      "started_at": "2026-11-01",
+      "workaround": "SSH 클라이언트 설정(~/.ssh/config)에 ServerAliveInterval 60을 추가합니다.",
+      "resolution_eta": "방화벽 정책 재검토 중 (일정 미정)",
+      "affected_assets": ["SRV-0058", "SRV-0061"]
+    },
+    {
+      "incident_id": "INC-2026-1119",
+      "title": "3층 복합기 드라이버 업데이트 후 출력 글자 깨짐",
+      "status": "진행 중",
+      "severity": "중간",
+      "started_at": "2026-11-19",
+      "workaround": "프린터 드라이버를 PCL6로 변경한 뒤 인쇄합니다.",
+      "resolution_eta": "2026-11-22 드라이버 재배포 예정",
+      "affected_assets": ["PRN-0301"]
+    },
+    {
+      "incident_id": "INC-2026-1104",
+      "title": "Galaxy Book3 Pro 일부 개체의 디스플레이 깜빡임 (패널 결함)",
+      "status": "진행 중",
+      "severity": "중간",
+      "started_at": "2026-11-04",
+      "workaround": "화면 주사율을 60Hz로 낮추면 완화될 수 있습니다. 증상이 심하면 수리 입고 전까지 외부 모니터를 사용합니다.",
+      "resolution_eta": "제조사 무상 수리 (입고 후 약 3영업일)",
+      "affected_assets": ["NB-0821"]
+    },
+    {
+      "incident_id": "INC-2026-0921",
+      "title": "LG gram 16에서 크롬 하드웨어 가속 사용 시 화면 멈춤",
+      "status": "해결됨",
+      "severity": "낮음",
+      "started_at": "2026-09-21",
+      "workaround": "크롬 설정에서 '가능한 경우 그래픽 가속 사용'을 끄고 크롬을 재시작합니다.",
+      "resolution_eta": "2026-10-02 해결 완료",
+      "affected_assets": ["NB-0555"]
+    }
+  ]
+}

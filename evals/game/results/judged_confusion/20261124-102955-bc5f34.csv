@@ -1,0 +1,8 @@
+﻿항목,정답,0,1,2,3,오류,합계
+specificity,0,2,0,0,,0,2
+specificity,1,1,15,1,,0,17
+specificity,2,0,2,15,,0,17
+severity,0,3,0,0,0,0,3
+severity,1,0,8,1,0,0,9
+severity,2,0,0,16,0,0,16
+severity,3,0,0,0,8,0,8

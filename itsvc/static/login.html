@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로그인 · IT 요청 데스크</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <main class="login-wrap">
+    <form class="login-card" id="login-form" autocomplete="off">
+      <div class="brand">IT 요청 데스크<small>장애, 권한, 사용법 문의를 대화로 접수합니다</small></div>
+      <div class="field">
+        <label for="user-id">사용자 ID</label>
+        <input class="input" id="user-id" name="user_id" inputmode="text" maxlength="32" placeholder="예: 1" required autofocus>
+      </div>
+      <div class="form-error" id="error" role="alert" hidden></div>
+      <button class="btn primary" id="submit" type="submit">로그인</button>
+      <p class="hint">ID만 입력하면 해당 사용자의 자산 DB와 대화 상태로 시작합니다. 데모 사용자 ID는 1입니다.</p>
+    </form>
+  </main>
+  <script>
+    const form = document.getElementById('login-form');
+    const errorBox = document.getElementById('error');
+    const submit = document.getElementById('submit');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const userId = document.getElementById('user-id').value.trim();
+      if (!userId) return;
+      errorBox.hidden = true;
+      submit.disabled = true;
+      try {
+        const res = await fetch('/api/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ user_id: userId }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.detail || '로그인하지 못했습니다.');
+        location.href = '/chat';
+      } catch (err) {
+        errorBox.textContent = err.message;
+        errorBox.hidden = false;
+        submit.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
